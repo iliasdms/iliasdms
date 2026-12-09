@@ -1,4 +1,4 @@
-# Mohamed Ilias Damis
+# Ilias Damis
 
 **Tests automatisés et évaluation de systèmes d’IA**  
 Je recherche un **stage de fin d’études de 6 mois à partir de mars 2027**. Basé à Besançon, je suis mobile dans toute la France.

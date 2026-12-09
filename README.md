@@ -1,103 +1,27 @@
-# 👋 Salut, moi c’est Ilias
+# Mohamed Ilias Damis
 
-**Étudiant en Master Ingénierie des Systèmes et Logiciels | Master 1 Data Science & Analyse | Développeur Web & IA**
+**Tests automatisés et évaluation de systèmes d’IA**  
+Je recherche un **stage de fin d’études de 6 mois à partir de mars 2027**. Basé à Besançon, je suis mobile dans toute la France.
 
-> 🎯 **Actuellement à la recherche d'une alternance Ingénierie des Systèmes et Logiciels (frontend ou full-stack) dès janvier 2025.**
+[LinkedIn](https://www.linkedin.com/in/ilias-damis-22a500295/) · [Me contacter par e-mail](mailto:damisilias1@gmail.com)
 
-Bienvenue sur mon GitHub ! Passionné par le développement web, l’intelligence artificielle et la data, j’aime créer des solutions innovantes et performantes.
+Je suis en Master 2 Ingénierie des systèmes et logiciels à l’Université Marie et Louis Pasteur, après un M1 en Analyse et science des données à l’Université d’Alger 1. Ce qui relie ces deux parcours, c’est une question que je retrouve dans mes projets : comment vérifier qu’un système produit le résultat attendu ?
 
----
+## Trois projets autour de la validation
 
-## 🚀 À propos de moi
+### Number One · Tests d’une plateforme de classement
 
-Étudiant en Master Ingénierie des Systèmes et Logiciels, titulaire d’un Master 1 Data Science & Analyse, je combine une solide expertise technique (web et IA) à une grande curiosité pour les nouvelles technologies.  
-Je m’adapte rapidement et j’aime travailler en équipe pour transformer les idées en applications concrètes.
+Sur cette plateforme, les utilisateurs publient des œuvres, votent et consultent les classements. À six, nous avons décrit les comportements attendus dans **60 scénarios d’acceptation** en Gherkin avec Cucumber. J’ai participé à l’automatisation des tests d’intégration avec JUnit et MockMvc et des parcours de bout en bout avec Playwright.
 
-- 🔭 En ce moment : Développement d’applications web (frontend & backend) et projets IA/ML
-- 🌱 Toujours en veille sur les nouveautés (frameworks, bonnes pratiques, UX/UI)
-- 💡 Rigoureux, créatif, orienté solution
-- 🤝 Bonne communication et esprit collaboratif
+### Pipeline RAG local · Évaluation des réponses en cours
 
----
+Une réponse peut sembler convaincante tout en ajoutant des informations absentes des sources. Pour repérer ces écarts, je construis un jeu de référence et j’évalue avec DeepEval deux critères : la pertinence de la réponse pour la question posée et sa fidélité aux documents récupérés. Le pipeline utilise Python, ChromaDB et Ollama.
 
-## 🛠️ Compétences techniques
+### Contrats Java · Vérification formelle
 
-**Langages :**  
-Python · JavaScript · TypeScript · Java
+J’ai étudié l’effet du contexte documentaire sur les contrats JML générés par Qwen 4B. J’ai ensuite utilisé KeY pour vérifier ces contrats par rapport au code Java et analyser les erreurs du modèle.
 
-**Frontend :**  
-Vue.js · Nuxt.js · React · GSAP
+## Code à explorer
 
-**Backend :**  
-Node.js · Express.js · PHP
-
-**Data/IA :**  
-TensorFlow · PyTorch · Scikit-learn · Pandas · NumPy
-
-**Bases de données :**  
-MongoDB · MySQL · PostgreSQL
-
-**Cloud & DevOps :**  
-Git · Netlify
-
----
-
-## 💼 Ma recherche d’alternance
-
-Je suis actuellement à la recherche d’une alternance en développement web (frontend ou full-stack) pour approfondir mes compétences et contribuer à des projets innovants.
-
-- **Période :** Dès janvier 2025, présence à l'université septembre-décembre 2025 et septembre-novembre 2026, reste du temps en entreprise
-- **Secteurs :** Web, IA, Data, Applications innovantes
-- **Localisation :** Flexible (présentiel, hybride, télétravail possible)
-- **Contact :** [LinkedIn](https://www.linkedin.com/in/ilias-damis-22a500295/) · Email: damisilias1@gmail.com
-
----
-
-## 🎓 Formation
-
-- **Master Ingénierie des Systèmes et Logiciels** (en cours, Université Marie et louis pasteur (ex franche-comté)
-- **Master 1 Data Science & Analyse** (Université D'Alger 1)
-
----
-
-## 📊 Catégories de projets
-
-- 🎨 **Frontend** : Interfaces modernes et responsives
-- 🚀 **Full-Stack** : Solutions complètes, frontend & backend
-- 🧠 **IA/ML** : Systèmes intelligents et adaptatifs
-- 📊 **Data** : Pipelines et analytics
-- 🔒 **Sécurité** : Outils et bonnes pratiques cybersécurité
-
----
-
-## 🌟 Projets phares
-
-- 🌐 **Apps Web modernes** : Performance et expérience utilisateur
-- 🤖 **Solutions IA** : Projets ML appliqués
-- 🔍 **Analytics** : Dashboards et outils data
-- 🛡️ **Sécurité** : Outils cybersécurité
-
----
-
-## 📈 GitHub Stats
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iliasdms&layout=compact&hide_border=true)
-
----
-
-## 💡 Fun Facts
-
-- 🌱 Apprenant perpétuel, passionné par l’innovation technologique
-- 🎯 J’adore résoudre des challenges et concrétiser des idées
-- 🤖 L’IA me fascine par son potentiel transformateur
-- 🔐 Importance de la sécurité et de la scalabilité
-- 🎨 Fan d’UX/UI pour des produits beaux et efficaces
-
----
-
-## 🤝 On discute ?
-
-Je suis ouvert à toute opportunité d’alternance, de projet ou de collaboration.  
-N’hésitez pas à me contacter !
-
---
+- [Deep learning](https://github.com/iliasdms/tp-deep-learning) — Travaux pratiques sur les réseaux de neurones.
+- [Tarot africain](https://github.com/iliasdms/tarot-game) — Jeu mobile développé avec Flutter où le joueur affronte des adversaires pilotés par le programme.
